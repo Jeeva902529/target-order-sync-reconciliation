@@ -1,0 +1,19 @@
+# Secrets & Local Store Mapping
+.env
+.env.local
+stores.json
+
+# Generated Dashboard Output
+target_sync_reconciliation*.html
+
+# Python Artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

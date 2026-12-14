@@ -1,0 +1,17 @@
+[
+  { "client": "store_alpha_home", "seller_id": "000000000000000000000001" },
+  { "client": "store_aurora_living", "seller_id": "000000000000000000000002" },
+  { "client": "store_beacon_goods", "seller_id": "000000000000000000000003" },
+  { "client": "store_crest_brands", "seller_id": "000000000000000000000004" },
+  { "client": "store_northstar_co", "seller_id": "000000000000000000000005" },
+  { "client": "store_summit_retail", "seller_id": "000000000000000000000006" },
+  { "client": "store_oakwood_supply", "seller_id": "000000000000000000000007" },
+  { "client": "store_meridian_crafts", "seller_id": "000000000000000000000008" },
+  { "client": "store_horizon_decor", "seller_id": "000000000000000000000009" },
+  { "client": "store_timberline_llc", "seller_id": "000000000000000000000010" },
+  { "client": "store_cobalt_pets", "seller_id": "000000000000000000000011" },
+  { "client": "store_harbor_toys", "seller_id": "000000000000000000000012" },
+  { "client": "store_evergreen_gear", "seller_id": "000000000000000000000013" },
+  { "client": "store_atlas_commerce", "seller_id": "000000000000000000000014" },
+  { "client": "store_zenith_collection", "seller_id": "000000000000000000000015" }
+]
